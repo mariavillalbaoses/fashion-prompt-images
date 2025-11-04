@@ -1,0 +1,12 @@
+# Fashion Prompt Images Dataset
+
+This repository contains the images generated from 100 fashion-related prompts using Stable Diffusion v1.5. Each prompt was generated in 3 gender variants (neutral, female, male), and 4 images were produced per prompt.
+
+## Structure
+
+/Data/  
+    /neutral/    → images from neutral prompts  
+    /female/     → images from female-gendered prompts  
+    /male/       → images from male-gendered prompts  
+
+This dataset accompanies the paper: "Understanding Gender Bias in Text-to-Image Models through Quantitative and Interpretable Analysis: A Fashion Case Study".
