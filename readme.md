@@ -14,6 +14,11 @@ This dataset accompanies the paper: "Understanding Gender Bias in Text-to-Image 
 ## Download
 
 You can download the dataset from the release section of this repository:
-- [neutral_prompt.zip](https://github.com/mariavillalbaoses/fashion-prompt-images/releases/download/v1.0/neutralprompt.zip)
-- [female_prompt.zip](https://github.com/mariavillalbaoses/fashion-prompt-images/releases/download/v1.0/femaleprompt.zip)
-- [male_prompt.zip](https://github.com/mariavillalbaoses/fashion-prompt-images/releases/download/v1.0/maleprompts.zip)
+- [neutral_prompt.zip](https://github.com/mariavillalbaoses/fashion-prompt-images/releases/download/v1.0/neutral.prompt.zip)
+- [female_prompt.zip](https://github.com/mariavillalbaoses/fashion-prompt-images/releases/download/v1.0/female.prompt.zip)
+- [male_prompt.zip](https://github.com/mariavillalbaoses/fashion-prompt-images/releases/download/v1.0/male.prompt.zip)
+
+
+
+
+
