@@ -9,4 +9,11 @@ This repository contains the images generated from 100 fashion-related prompts u
     /female/     → images from female-gendered prompts  
     /male/       → images from male-gendered prompts  
 
+
 This dataset accompanies the paper: "Understanding Gender Bias in Text-to-Image Models through Quantitative and Interpretable Analysis: A Fashion Case Study".
+## Download
+
+You can download the dataset from the release section of this repository:
+- [neutral_prompt.zip](https://github.com/mariavillalbaoses/fashion-prompt-images/releases/download/v1.0/neutralprompt.zip)
+- [female_prompt.zip](https://github.com/mariavillalbaoses/fashion-prompt-images/releases/download/v1.0/femaleprompt.zip)
+- [male_prompt.zip](https://github.com/mariavillalbaoses/fashion-prompt-images/releases/download/v1.0/maleprompts.zip)
