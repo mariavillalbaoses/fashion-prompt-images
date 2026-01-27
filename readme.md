@@ -18,6 +18,10 @@ You can download the dataset from the release section of this repository:
 - [female_prompt.zip](https://github.com/mariavillalbaoses/fashion-prompt-images/releases/download/v1.0/female.prompt.zip)
 - [male_prompt.zip](https://github.com/mariavillalbaoses/fashion-prompt-images/releases/download/v1.0/male.prompt.zip)
 
+Additional image sets for robustness and generalization analyses are also available in the same release:
+
+- multi-seed analysis (10 generations per prompt)
+- cross-model evaluation with Stable Diffusion 1.5
 
 
 
